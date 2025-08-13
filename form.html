@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Study Habits & Time Management Survey</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Study Habits & Time Management Survey</h1>
+
+  <form>
+    <div class="form-control">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Your full name" required />
+    </div>
+
+    <div class="form-control">
+      <label for="age">Age</label>
+      <input type="number" id="age" name="age" placeholder="Your age" min="15" max="100" required />
+    </div>
+
+    <div class="form-control">
+      <label for="year">Year of Study</label>
+      <select id="year" name="year" required>
+        <option value="" disabled selected>Select your year</option>
+        <option value="1">1st Year</option>
+        <option value="2">2nd Year</option>
+        <option value="3">3rd Year</option>
+        <option value="4">4th Year</option>
+        <option value="other">Other</option>
+      </select>
+    </div>
+
+    <fieldset>
+      <legend>On average, how many hours do you study daily?</legend>
+      <label><input type="radio" name="study_hours" value="less_than_1" required> Less than 1 hour</label>
+      <label><input type="radio" name="study_hours" value="1_to_3"> 1 to 3 hours</label>
+      <label><input type="radio" name="study_hours" value="3_to_5"> 3 to 5 hours</label>
+      <label><input type="radio" name="study_hours" value="more_than_5"> More than 5 hours</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>What time of day do you prefer to study?</legend>
+      <label><input type="checkbox" name="study_time" value="morning"> Morning</label>
+      <label><input type="checkbox" name="study_time" value="afternoon"> Afternoon</label>
+      <label><input type="checkbox" name="study_time" value="evening"> Evening</label>
+      <label><input type="checkbox" name="study_time" value="night"> Night</label>
+    </fieldset>
+
+    <div class="form-control">
+      <label for="methods">What study methods do you use? (e.g., flashcards, group study, summaries)</label>
+      <textarea id="methods" name="methods" rows="4" placeholder="Describe your study methods..."></textarea>
+    </div>
+
+    <fieldset>
+      <legend>Do you use any tools to manage your time? (Select all that apply)</legend>
+      <label><input type="checkbox" name="tools" value="planner"> Planner/Diary</label>
+      <label><input type="checkbox" name="tools" value="digital_apps"> Digital apps (Google Calendar, Todoist, etc.)</label>
+      <label><input type="checkbox" name="tools" value="alarms"> Alarms/Reminders</label>
+      <label><input type="checkbox" name="tools" value="none"> None</label>
+    </fieldset>
+
+    <div class="form-control">
+      <label for="challenges">What are the biggest challenges you face in managing your study time?</label>
+      <textarea id="challenges" name="challenges" rows="4" placeholder="Describe any challenges..."></textarea>
+    </div>
+
+    <button type="submit">Submit</button>
+  </form>
+
+</body>
+</html>
